@@ -17,16 +17,16 @@
 
 ---
 
-### 👨‍💻 Do problema à aplicação
+### Do problema à aplicação
 
-Sou **Marcos Ryan Oliveira Porto**. Desenvolvo projetos web e mobile para colocar em prática interfaces, regras de negócio e bancos de dados. Gosto de entender uma necessidade e acompanhar a solução da primeira tela à publicação.
+Sou Marcos Ryan Oliveira Porto. Desenvolvo projetos web e mobile para colocar em prática interfaces, regras de negócio e bancos de dados. Gosto de entender uma necessidade e acompanhar a solução da primeira tela à publicação.
 
-- 🎓 Construindo minha base em **ADS no IFNMG — Campus Almenara**.
-- 🛠️ Trabalhando com **React, TypeScript, React Native e SQL** em projetos práticos.
-- 🌱 Aprofundando conhecimentos em **back-end, modelagem de dados e controle de acesso**.
-- 🤝 Buscando oportunidades para **aprender, contribuir e evoluir em desenvolvimento de software**.
+-  Construindo minha base em ADS no IFNMG — Campus Almenara.
+-  Trabalhando com React, TypeScript, React Native e SQL em projetos práticos.
+-  Aprofundando conhecimentos em back-end, modelagem de dados e controle de acesso.
+-  Buscando oportunidades para aprender, contribuir e evoluir em desenvolvimento de software.
 
-### ⚡ Tecnologias que uso e estudo
+###  Tecnologias que uso e estudo
 
 <p align="center">
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" height="42" alt="TypeScript" title="TypeScript" />
@@ -52,47 +52,33 @@ Sou **Marcos Ryan Oliveira Porto**. Desenvolvo projetos web e mobile para coloca
 
 ---
 
-### 🚀 Projetos em destaque
+### Projetos em destaque
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🏟️ Atlética MaccoLoco
+### Atlética MaccoLoco
 
-**Uma plataforma para conectar a atlética.**
+Uma plataforma para conectar a atlética.
 
 Site, inscrições de atletas, loja, pedidos com Pix e painel da direção. Ingressos com QR Code e check-in completam o fluxo dos eventos.
 
-**React · TypeScript · Workers · D1 · Drizzle · Supabase Auth**
+React · TypeScript · Workers · D1 · Drizzle · Supabase Auth
 
 [Explorar código →](https://github.com/marcosryan10/atletica-maccoloco) · [Acessar site ↗](https://atletica-maccoloco.mro1.workers.dev/)
 
 </td>
 <td width="50%" valign="top">
 
-### 🕵️ Caso SQL
 
-**Aprender SQL resolvendo um mistério.**
+### Barba & Hora
 
-Jogo de investigação com 12 desafios em três níveis. SQLite real executado no navegador, com pistas, dicas e validação das consultas.
-
-**JavaScript · SQLite · WebAssembly · Web Workers**
-
-[Explorar código →](https://github.com/marcosryan10/caso-sql) · [Jogar agora ↗](https://marcosryan10.github.io/caso-sql/)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### ✂️ Barba & Hora
-
-**Agendamento do cliente à gestão da agenda.**
+Agendamento do cliente à gestão da agenda.
 
 Aplicativo para barbearias com jornadas de cliente e administrador e regras para impedir reservas sobrepostas.
 
-**React Native · Expo · TypeScript · Supabase · PostgreSQL**
+React Native · Expo · TypeScript · Supabase · PostgreSQL
 
 [Explorar projeto →](https://github.com/marcosryan10/barba-hora)
 
@@ -101,13 +87,13 @@ Aplicativo para barbearias com jornadas de cliente e administrador e regras para
 </td>
 <td width="50%" valign="top">
 
-### 🎨 Portal IFNMG
+### Portal IFNMG
 
-**Os primeiros passos também fazem parte.**
+Os primeiros passos também fazem parte.
 
 Estudo independente de interface de login em HTML e CSS, inspirado na identidade visual do IFNMG. Um registro da minha evolução no desenvolvimento web.
 
-**HTML · CSS · Formulários · Interface**
+HTML · CSS · Formulários · Interface
 
 [Explorar estudo →](https://github.com/marcosryan10/project-ifnmg-login)
 
@@ -117,7 +103,7 @@ Estudo independente de interface de login em HTML e CSS, inspirado na identidade
 </tr>
 </table>
 
-### 🏆 Uma conquista em equipe · PeriFlow
+###  Uma conquista em equipe · PeriFlow
 
 > **2º lugar em um hackathon**
 >
