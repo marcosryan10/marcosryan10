@@ -131,4 +131,3 @@ Estudo independente de interface de login em HTML e CSS, inspirado na identidade
   <strong>Vamos construir o próximo projeto?</strong><br/>
   <a href="https://www.linkedin.com/in/marcosryanl/">Converse comigo no LinkedIn</a>
 </p>
-
