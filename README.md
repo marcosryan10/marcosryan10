@@ -85,6 +85,8 @@ React Native · Expo · TypeScript · Supabase · PostgreSQL
 <sub>Em desenvolvimento: uso real depende da configuração do Supabase e da validação de notificações em aparelhos físicos.</sub>
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### Portal IFNMG
@@ -98,6 +100,20 @@ HTML · CSS · Formulários · Interface
 [Explorar estudo →](https://github.com/marcosryan10/project-ifnmg-login)
 
 <sub>Exercício visual independente, sem autenticação e sem vínculo com o portal oficial.</sub>
+
+</td>
+
+<td width="50%" valign="top">
+
+### Portfólio pessoal
+
+Minha trajetória e meus projetos em um só lugar.
+
+Site pessoal com apresentação, projetos selecionados, formação, tecnologias e participação no hackathon com o PeriFlow. Interface responsiva publicada no GitHub Pages.
+
+HTML · CSS · JavaScript · GitHub Pages
+
+[Explorar código →](https://github.com/marcosryan10/marcosryan10.github.io) · [Visitar portfólio ↗](https://marcosryan10.github.io/)
 
 </td>
 </tr>
