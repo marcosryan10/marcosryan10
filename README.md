@@ -47,7 +47,7 @@ Sou Marcos Ryan Oliveira Porto. Desenvolvo projetos web e mobile para colocar em
   <strong>Web</strong> · React, TypeScript, JavaScript, HTML e CSS<br/>
   <strong>Mobile</strong> · React Native e Expo<br/>
   <strong>Back-end e dados</strong> · Supabase, PostgreSQL, SQLite, Cloudflare Workers e D1<br/>
-  <strong>Base e ferramentas</strong> · Python, C, Git e GitHub Actions
+  <strong>Base e ferramentas</strong> · Java, Git e GitHub Actions
 </p>
 
 ---
